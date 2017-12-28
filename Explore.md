@@ -1,1 +1,1 @@
-Explore - TheBlogz.in 
+[Explore ](http://theblogz.in/topics/explore/)
